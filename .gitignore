@@ -1,0 +1,58 @@
+# Node / package artifacts
+node_modules/**
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js / build outputs
+.next/
+out/
+build/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+.env.test
+.env.production
+.env.docker
+secrets.json
+
+# Logs and temporary files
+*.log
+tmp/
+.temp/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-workspace
+.history/
+
+# Vercel / deployment
+.vercel/
+.vercel_build_output/
+
+# Coverage / reports
+coverage/
+reports/
+
+# Docker
+docker-compose.override.yml
+
+# Archives / packages
+*.tgz
+
+# Server-specific build outputs
+server/dist/
+server/build/
